@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+app.db
+datasets/*
+*.joblib
+.env
+.venv/
+venv/
